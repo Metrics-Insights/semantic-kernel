@@ -1,4 +1,5 @@
 <Solution>
+  <Folder Name="/samples/tp-telemetry/" />
   <Folder Name="/Solution Items/">
     <File Path="../.editorconfig" />
     <File Path="../.github/workflows/dotnet-format.yml" />
@@ -40,8 +41,8 @@
     <Project Path="samples/Demos/ModelContextProtocolPlugin/ModelContextProtocolPlugin.csproj" />
     <Project Path="samples/Demos/ModelContextProtocolPluginAuth/ModelContextProtocolPluginAuth.csproj" />
     <Project Path="samples/Demos/OllamaFunctionCalling/OllamaFunctionCalling.csproj" />
-    <Project Path="samples/Demos/OnnxSimpleRAG/OnnxSimpleRAG.csproj" />
     <Project Path="samples/Demos/OnnxSimpleChatWithCuda/OnnxSimpleChatWithCuda.csproj" />
+    <Project Path="samples/Demos/OnnxSimpleRAG/OnnxSimpleRAG.csproj" />
     <Project Path="samples/Demos/OpenAIRealtime/OpenAIRealtime.csproj" />
     <Project Path="samples/Demos/ProcessWithDapr/ProcessWithDapr.csproj" />
     <Project Path="samples/Demos/QualityCheck/QualityCheckWithFilters/QualityCheckWithFilters.csproj" />
@@ -106,6 +107,7 @@
     <Project Path="src/Agents/Copilot/Agents.CopilotStudio.csproj" />
     <Project Path="src/Agents/Core/Agents.Core.csproj" />
     <Project Path="src/Agents/Magentic/Agents.Magentic.csproj" />
+    <Project Path="src/Agents/OllamaAI/Agents.OllamaAI.csproj" />
     <Project Path="src/Agents/OpenAI/Agents.OpenAI.csproj" />
     <Project Path="src/Agents/Orchestration/Agents.Orchestration.csproj" />
     <Project Path="src/Agents/UnitTests/Agents.UnitTests.csproj" />

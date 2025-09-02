@@ -8,7 +8,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using Azure.Core;
 
-namespace Microsoft.SemanticKernel.Agents.AzureAI;
+namespace Microsoft.SemanticKernel.Agents.OllamaAI;
 
 /// <summary>
 /// Extensions for rerouting URIs for Azure AI Agents and Workflows.

@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 using Azure.Core;
 using Azure.Core.Pipeline;
 
-namespace Microsoft.SemanticKernel.Agents.AzureAI;
+namespace Microsoft.SemanticKernel.Agents.OllamaAI;
 
 /// <summary>
 /// RoutingPolicy for managing Foundry Workflows.
